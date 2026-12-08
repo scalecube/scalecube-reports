@@ -55,7 +55,7 @@
   </scm>
 
   <properties>
-    <scalecube-test-support.version>0.1.16-rc1</scalecube-test-support.version>
+    <scalecube-test-support.version>0.1.16</scalecube-test-support.version>
 
     <distributionManagement.url>https://maven.pkg.github.com/scalecube/scalecube-reports
     </distributionManagement.url>
